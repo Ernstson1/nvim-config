@@ -10,3 +10,6 @@ vim.opt.expandtab = true
 
 -- Soft-wrap long lines instead of scrolling sideways (LazyVim already sets linebreak, so wraps happen at word boundaries)
 vim.opt.wrap = true
+
+-- snacks.scroll doesn't animate mouse/trackpad scrolling, so scroll 1 line per step to make the trackpad feel smooth
+vim.opt.mousescroll = "ver:1,hor:2"
